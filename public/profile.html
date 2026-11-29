@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h2>My Profile</h2>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+
+    <div class="container">
+        <h1>Profile Details</h1>
+
+        <form id="profileForm">
+            <label>Full Name</label>
+            <input type="text" id="profileName" required>
+
+            <label>Email Address</label>
+            <input type="email" id="profileEmail" readonly>
+
+            <label>Account Created</label>
+            <input type="text" id="profileDate" readonly>
+
+            <button type="submit">Update Profile</button>
+        </form>
+
+        <p id="profileMessage"></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

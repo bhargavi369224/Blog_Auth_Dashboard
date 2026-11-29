@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h2>My Dashboard</h2>
+        <div>
+            <a href="profile.html">My Profile</a>
+            <button id="logoutBtn" class="small-btn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="dashboard">
+        <h1>Welcome, <span id="userName">User</span></h1>
+
+        <section class="card">
+            <h2>Create New Blog</h2>
+
+            <form id="blogForm">
+                <input type="text" id="title" placeholder="Blog Title" required>
+                <textarea id="content" placeholder="Write your blog..." required></textarea>
+                <button type="submit">Publish Blog</button>
+            </form>
+
+            <p id="blogMessage"></p>
+        </section>
+
+        <h2>My Blogs</h2>
+        <div id="blogList"></div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
